@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="pt-BR"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <title>Tigre Dançante</title> 
+  <style> 
+    body { 
+      margin: 0; 
+      background: linear-gradient(to bottom, #ffecd2, #fcb69f); 
+      height: 100vh; 
+      overflow: hidden; 
+      display: flex; 
+      justify-content: center; 
+      align-items: center; 
+    } 
+
+    .tiger-container { 
+      position: relative; 
+      width: 100%; 
+      height: 100%; 
+    } 
+
+    .tiger { 
+      width: 200px; 
+      height: auto; 
+      position: absolute; 
+      bottom: 0; 
+      animation: moveSide 5s linear infinite alternate, 
+                 jump 1s ease-in-out infinite; 
+    } 
+
+    /* Animação de pular (dançar) */ 
+    @keyframes jump { 
+      0%, 100% { 
+        transform: translateY(0) rotate(0deg); 
+      } 
+      50% { 
+        transform: translateY(-30px) rotate(5deg); 
+      } 
+    } 
+
+    /* Animação de ir da esquerda para a direita */ 
+    @keyframes moveSide { 
+      0% { 
+        left: 0; 
+      } 
+      100% { 
+        left: calc(100% - 200px); /* Limite da tela menos a largura da imagem */ 
+      } 
+    } 
+  </style> 
+</head> 
+<body> 
+  <div class="tiger-container"> 
+    <img src="download.jpeg" alt="Tigre da Fortuna" class="tiger"> 
+  </div> 
+</body> 
+</html>

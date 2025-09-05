@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robô Cassino</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="tiger-animation">
+            <img src="download.jpeg" alt="Tigre da Fortuna" class="tiger tiger1">
+            <img src="download.jpeg" alt="Tigre da Fortuna" class="tiger tiger2">
+            <img src="download.jpeg" alt="Tigre da Fortuna" class="tiger tiger3">
+        </div>
+        <header class="app-header">
+            <h1><i class="fas fa-robot"></i> Robô Cassino <i class="fas fa-dice"></i></h1>
+        </header>
+
+        <main class="app-content">
+            <div class="initial-screen">
+                <button id="connect-button" class="pulse-button">
+                    <i class="fas fa-plug"></i> CONECTAR AO SERVIDOR
+                </button>
+            </div>
+
+            <div class="loading-screen hidden">
+                <div class="loading-animation">
+                    <div class="spinner"></div>
+                    <p>Conectando ao servidor...</p>
+                </div>
+            </div>
+
+            <div class="game-screen hidden">
+                <div class="value-display">
+                    <h2>Valor para Jogar</h2>
+                    <div class="value-container">
+                        <span id="game-value">100</span>
+                        <div class="money-animation">
+                            <i class="fas fa-coins coin coin1"></i>
+                            <i class="fas fa-coins coin coin2"></i>
+                            <i class="fas fa-coins coin coin3"></i>
+                            <i class="fas fa-dollar-sign dollar dollar1"></i>
+                            <i class="fas fa-dollar-sign dollar dollar2"></i>
+                        </div>
+                    </div>
+                    <button id="play-button" class="glow-button">
+                        <i class="fas fa-play-circle"></i> JOGAR AGORA
+                    </button>
+                </div>
+
+                <div class="winners-list">
+                    <h2><i class="fas fa-trophy"></i> Ganhadores Recentes</h2>
+                    <div class="winners-container">
+                        <ul id="winners">
+                            <!-- Lista de ganhadores será preenchida via JavaScript -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; 2024 Robô Cassino - Todos os direitos reservados</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
